@@ -4,7 +4,7 @@
 
 Led by [Prof. Hao Guo](https://ccst.tyut.edu.cn/info/2127/8338.htm), BIIV Lab studies how machines see and respond to fast motion and changing light. Our work connects brain-inspired computing, multimodal vision and industrial perception.
 
-[Lab website](https://tyut-biiv-lab.github.io/) · [People](https://tyut-biiv-lab.github.io/people/) · [Publications & Code](https://tyut-biiv-lab.github.io/publications/) · [Datasets](https://tyut-biiv-lab.github.io/datasets/)
+[Lab website](https://tyut-biiv-lab.github.io/) · [Group](https://tyut-biiv-lab.github.io/people/) · [Publications & Code](https://tyut-biiv-lab.github.io/publications/) · [Datasets](https://tyut-biiv-lab.github.io/datasets/)
 
 ## Selected Publications & Code
 
