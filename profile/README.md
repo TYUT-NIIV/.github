@@ -2,9 +2,9 @@
 
 **[College of Computer Science and Technology (College of Big Data)](https://ccst.tyut.edu.cn/xjEnglish/About_Us/College_Introduction.htm) · Taiyuan University of Technology**
 
-Led by [Prof. Hao Guo](https://ccst.tyut.edu.cn/info/2127/8338.htm), BIIV Lab studies how machines see and respond to fast motion and changing light. Our work connects brain-inspired computing, multimodal vision and industrial perception.
+Led by [Prof. Hao Guo](https://ccst.tyut.edu.cn/info/2127/8338.htm), NIIV Lab studies how machines see and respond to fast motion and changing light. Our work connects brain-inspired computing, multimodal vision and industrial perception.
 
-[Lab website](https://tyut-biiv-lab.github.io/) · [Group](https://tyut-biiv-lab.github.io/people/) · [Publications & Code](https://tyut-biiv-lab.github.io/publications/) · [Datasets](https://tyut-biiv-lab.github.io/datasets/)
+[Lab website](https://tyut-niiv.github.io/) · [Group](https://tyut-niiv.github.io/people/) · [Publications & Code](https://tyut-niiv.github.io/publications/) · [Datasets](https://tyut-niiv.github.io/datasets/)
 
 ## Selected Publications & Code
 
