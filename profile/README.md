@@ -1,4 +1,4 @@
-# Brain-Inspired Intelligence and Industrial Vision Lab
+# Neuro-inspired Industrial Vision Lab
 
 **[College of Computer Science and Technology (College of Big Data)](https://ccst.tyut.edu.cn/xjEnglish/About_Us/College_Introduction.htm) · Taiyuan University of Technology**
 
